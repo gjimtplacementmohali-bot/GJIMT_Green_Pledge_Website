@@ -10,7 +10,33 @@
 <body>
   <header class="topbar">
     <a class="brand" href="#">
-    <img src="gjimt logo.jpg" width="350" height="50">
+   <style>
+    .gjimt-logo {
+        width: 100%;
+        max-width: 350px;
+        height: auto;
+        object-fit: contain;
+        display: block;
+    }
+
+    @media (max-width: 768px) {
+        .gjimt-logo {
+            max-width: 250px;
+            width: 85%;
+            height: auto;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .gjimt-logo {
+            max-width: 200px;
+            width: 80%;
+            height: auto;
+        }
+    }
+</style>
+
+<img src="gjimt logo.jpg" alt="GJIMT Logo" class="gjimt-logo">
     </a>
     <span class="club-tag"><h2>GJIMT ECO CLUB</h2></span>
   </header>
